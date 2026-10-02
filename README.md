@@ -262,22 +262,6 @@ TravelGenie detects and blocks:
 - **Markdown** – Clean markdown for sharing
 - **JSON** – Machine-readable structured data
 
-## Deployment
-
-### Render (Free)
-
-1. Push to GitHub
-2. Connect repository to Render
-3. Add environment variables
-4. Deploy as Docker service
-
-### Railway (Free)
-
-1. Install Railway CLI
-2. Run `railway init`
-3. Configure `railway.json`
-4. Deploy with `railway up`
-
 ## Testing
 
 ```bash
@@ -290,58 +274,7 @@ pytest tests/ --cov=backend --cov=agents --cov=models
 # Run specific test
 pytest tests/test_security.py -v
 ```
-
-## Screenshots
-
-> The application features a modern dark theme with:
-> - Gradient backgrounds and glass-morphism cards
-> - Interactive form inputs
-> - Animated loading states
-> - Responsive layout
-> - Budget dashboard with metrics
-> - Day-by-day timeline itinerary
-> - Packing checklist with checkboxes
-> - Export buttons for all formats
-
-## Video Demo Script
-
-### 5-Minute Demo Outline
-
-**0:00-0:30 – Problem Statement**
-Travel planning is overwhelming. Users spend hours researching destinations, comparing prices, and creating itineraries.
-
-**0:30-1:00 – Solution Overview**
-TravelGenie is an AI-powered travel planner that creates personalized itineraries in seconds using a multi-agent system.
-
-**1:00-2:00 – Architecture Demo**
-Show the agent system: Planner, Itinerary, Budget, Weather, and Recommendation agents working together via MCP tools.
-
-**2:00-3:30 – Live Demo**
-Enter a destination (e.g., "Tokyo, Japan"), set budget and preferences, and watch the agents create a complete itinerary.
-
-**3:30-4:15 – Technical Deep Dive**
-Demonstrate the MCP server, security features, and real-time data fetching from free APIs.
-
-**4:15-5:00 – Conclusion**
-Show export features (PDF, Markdown, JSON) and summarize the technical implementation.
-
-## Kaggle Writeup Summary
-
-This project demonstrates:
-1. **Multi-Agent System** – 5 specialized agents with a planner orchestrator
-2. **MCP Integration** – 6 tools communicating through Model Context Protocol
-3. **Professional Security** – Input validation, prompt injection protection, rate limiting
-
-The system uses only free APIs and runs on a standard laptop, making it fully accessible for development and deployment.
-
 ## License
 
 MIT License
 
-## Acknowledgments
-
-- Google Gemini API for AI capabilities
-- OpenStreetMap for geographic data
-- Open-Meteo for weather forecasts
-- MCP Python SDK for tool integration
-- FastAPI and Streamlit for the web framework
